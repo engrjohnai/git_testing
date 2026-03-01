@@ -1,0 +1,58 @@
+/* bluestyle.css - Professional Blue Theme */
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #334e68;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    color: #102a43;
+    border-bottom: 3px solid #627d98;
+    padding-bottom: 10px;
+    margin-bottom: 30px;
+}
+
+p {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+}
+
+/* Container for your images */
+div {
+    margin: 20px 0;
+    padding: 10px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+div:hover {
+    transform: scale(1.02);
+}
+
+img {
+    display: block;
+    border-radius: 8px;
+}
+
+/* Specific styling for the width constraints you set in HTML */
+img[alt="Hello World from Space"] {
+    border: 2px solid #243b53;
+}
+
+img[alt="Hello Git"] {
+    border: 2px solid #486581;
+}
